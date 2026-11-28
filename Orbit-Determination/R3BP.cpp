@@ -17,7 +17,7 @@ struct SatelliteState {
     // velocity of satellite
     double vx = 0, vy = 0, vz = 0; 
 
-    //Unsure if we are using arrays so I added handlers in the stuct
+    //Unsure if we are using arrays so I added handlers in the struct
     static SatelliteState fromArray(const array<double, 6>& satelliteValue) {
         return {satelliteValue[0], satelliteValue[1], satelliteValue[2], satelliteValue[3], satelliteValue[4], satelliteValue[5]};
     }
