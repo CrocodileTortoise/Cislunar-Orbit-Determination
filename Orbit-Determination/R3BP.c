@@ -1,3 +1,12 @@
+/*
+    
+    Mitigating Bottlenecks 
+    and Load Imbalance in 
+    Computing Ensemble Kalman 
+    Filtering for Cislunar Orbit Determination
+
+*/
+
 
 #include <stdio.h>
 
@@ -8,6 +17,9 @@ typedef struct {
     // Velocity of satellite
     double vx, vy, vz;
 } SatelliteState;
+
+
+//Unsure if we are using arrays so I added handlers in the struct
 
 // Convert an array into a SatelliteState struct
 SatelliteState fromArray(const double satelliteValue[6]) {
