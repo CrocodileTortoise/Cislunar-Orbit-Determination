@@ -27,7 +27,7 @@ for N in "${NS[@]}"; do
     for P in "${PROCS[@]}"; do
         for ((t=1; t<=TRIALS; t++)); do
             START=$(date +%s.%N)
-            mpirun -np $P $EXE $N > /dev/null
+            mpirun -np $P $EXE $N > /dev/null 2>&1
             END=$(date +%s.%N)
             ELAPSED=$(echo "$END - $START" | bc -l)
             echo "$P,$N,$t,$ELAPSED" | tee -a $OUT
